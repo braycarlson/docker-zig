@@ -1,0 +1,24 @@
+.{
+    .name = .docker,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0xf255ffad4476d59c,
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "LICENSE",
+        "spec",
+        "src",
+    },
+    .dependencies = .{
+        .bounded = .{
+            .path = "../bounded-zig",
+        },
+        .json = .{
+            .path = "../json-zig",
+        },
+        .yaml = .{
+            .path = "../yaml-zig",
+        },
+    },
+}
